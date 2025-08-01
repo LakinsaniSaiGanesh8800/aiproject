@@ -1,0 +1,62 @@
+.container {
+  text-align: center;
+  background-color: #002B5C; /* Navy background */
+  color: white;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 50px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navigation ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.contact {
+  color: #00BFFF; /* Bright accent color */
+}
+
+.main-title {
+  font-size: 36px;
+  margin: 20px 0;
+}
+
+.highlight {
+  font-weight: bold;
+  color: gold;
+}
+
+.buttons {
+  margin: 20px 0;
+}
+
+.get-started, .book-demo {
+  padding: 10px 20px;
+  margin: 0 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.stat h2 {
+  font-size: 28px;
+}
+
+.footer {
+  margin-top: 30px;
+}
